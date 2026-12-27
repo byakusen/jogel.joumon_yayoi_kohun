@@ -607,7 +607,7 @@ setTimeout(function(){ document.documentElement.classList.remove('fwait'); }, 30
 .sqa{flex:1 1 auto;min-height:0;overflow:auto;font-size:1.08rem;line-height:1.95;border-top:2px dashed #BFE0DB;padding-top:.3rem}
 .sqa>b{font-family:"Zen Maru Gothic",sans-serif;font-size:1.3rem;color:var(--red)}
 .sqa .wl{display:block}
-.sqa em,.wqa em{font-style:normal;font-weight:700;color:var(--red)}
+.sqa em{font-style:normal;font-weight:700;color:var(--red)}
 .sbtns .shint{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-size:.92rem;font-weight:700;cursor:pointer;background:#FFF3D2;color:#8A6205;border:2px solid #E4C471;border-radius:99px;padding:.25rem 1rem}
 .spicbox.quiz svg{cursor:crosshair}
 .spicbox.quiz .sspot{display:none}
@@ -641,46 +641,7 @@ setTimeout(function(){ document.documentElement.classList.remove('fwait'); }, 30
 .sev{flex:1 1 auto;min-height:0;overflow:auto;border-collapse:collapse;font-size:1rem;line-height:1.9}
 .sev .er{display:flex;gap:.6em;border-top:1px solid var(--line);padding:.1rem .2rem}
 .sev .er b{flex:0 0 8.6em;color:#0E6E64;font-weight:700}
-/* 重要語句クイズ */
-.setwrap[data-set="w"]{position:relative}
-.wqgo{position:absolute;right:.5rem;bottom:.5rem;z-index:6;font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.05rem;cursor:pointer;
-  color:var(--ink);background:#FFE58A;border:0;border-radius:99px;padding:.32rem 1.2rem;box-shadow:0 3px 0 #C9A227}
-.wqgo:hover{background:#FFEDA8}
-.wquiz{position:absolute;inset:0;z-index:8;display:none;flex-direction:column;gap:.7rem;background:var(--card);border:3px solid var(--gl);border-radius:var(--r);padding:.8rem 1rem;overflow:hidden}
-.wquiz.on{display:flex;animation:in .25s ease both}
-.wqhead{flex:0 0 auto;display:flex;align-items:center;gap:.8rem;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.15rem;color:var(--gl)}
-.wqhead b{background:var(--gl);color:#fff;border-radius:7px;padding:.15em .8em}
-.wqhead .dots{letter-spacing:.12em}
-.wqhead button{margin-left:auto}
-.wquiz button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;cursor:pointer}
-.wqs{font-size:1.05rem !important;color:#6A40A8;background:#F4EFFB;border:2px solid #CDB9EC;border-radius:99px;padding:.3rem 1.2rem}
-.wqs.main{color:#fff;background:var(--gl);border-color:var(--gl)}
-.wqs.hintb{color:#8A6205;background:#FFF3D2;border-color:#E4C471}
-.wqmid{flex:1 1 auto;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;text-align:center}
-.wqmid h2{font-size:1.9rem;color:var(--gl)}
-.wqmid p{font-size:1.3rem;line-height:1.7}
-.wqsets{display:flex;flex-wrap:wrap;justify-content:center;gap:.8rem}
-.wqsets button{font-size:1.5rem;min-width:9rem;color:#6A40A8;background:#F4EFFB;border:2px solid #CDB9EC;border-radius:14px;padding:.8rem 1.2rem}
-.wqsets button:hover{border-color:var(--gl)}
-.wqbody{flex:1 1 auto;min-height:0;display:grid;grid-template-columns:1.35fr 1fr;gap:1rem}
-.wqa{position:relative;min-width:0;min-height:0;display:flex;flex-direction:column;gap:.5rem}
-.wqask{flex:0 0 auto;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.3rem}
-.wqtxt{flex:1 1 auto;min-height:0;overflow:auto;font-size:1.7rem;line-height:2.1}
-.wqtxt .wl{display:block;margin-bottom:.3em}
-.wqhole{display:inline-block;min-width:5em;text-align:center;background:#FFF3CF;border-bottom:3px solid #E8B424;border-radius:6px 6px 0 0;color:#A8770A;font-weight:900;line-height:1.5}
-.wqpic{flex:1 1 auto;min-height:0;background:center/contain no-repeat;border-radius:10px}
-.wqname{flex:0 0 auto;text-align:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.7rem;line-height:1.6;color:var(--red)}
-.wqch{min-height:0;display:grid;grid-template-rows:repeat(4,minmax(0,1fr));gap:.6rem}
-.wqch button{font-size:1.6rem !important;line-height:1.5;background:#fff;color:var(--ink);border:2px solid var(--line);border-radius:14px;padding:.4rem .6rem .1rem;min-width:0}
-.wqch button:hover:not(:disabled){border-color:var(--gl);background:#FBF9FE}
-.wqch button.right{border-color:var(--red);background:#FFF4F2;color:var(--red)}
-.wqch button.wrong{opacity:.45;background:#EEF2F5}
-.wqch button.off{text-decoration:line-through;opacity:.35}
-.wqch button:disabled{cursor:default}
-.wqfoot{flex:0 0 auto;display:flex;gap:.7rem;justify-content:center;min-height:2.6rem}
-.wqmiss{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;max-height:9rem;overflow:auto}
-.wqmiss button{font-size:1.2rem !important;line-height:1.5;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:10px;padding:.35rem .8rem .1rem}
-.wquiz button:focus-visible,.sbtns button:focus-visible,.cans:focus-visible,.wqgo:focus-visible{outline:3px solid #FFD24A;outline-offset:1px}
+.sbtns button:focus-visible,.cans:focus-visible{outline:3px solid #FFD24A;outline-offset:1px}
 /* おしたものを大きく出す */
 .szoom{position:absolute;inset:0;z-index:9;display:none;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);background:var(--card);
   border:3px solid #12867A;border-radius:var(--r);overflow:hidden;box-shadow:0 8px 28px rgba(9,26,42,.3)}
@@ -739,17 +700,136 @@ setTimeout(function(){ document.documentElement.classList.remove('fwait'); }, 30
   .mlab i{font-size:27px;margin:0}
   .tcard span{display:none}
   .tcard b{font-size:32px}
-  .wqgo{position:static;align-self:center}
-  .wqbody{grid-template-columns:1fr;grid-template-rows:minmax(0,1.15fr) minmax(0,1fr)}
-  .wqtxt{font-size:1.35rem}
-  .wqch{grid-template-rows:repeat(2,minmax(0,1fr));grid-template-columns:1fr 1fr}
-  .wqch button{font-size:1.25rem !important}
-  .wqhead{gap:.4rem;font-size:1rem}
-  .wqhead .dots{letter-spacing:0}
   .szside{padding:.6rem .8rem;gap:.4rem}
   .szhead{min-height:0}
   .szhead b{font-size:1.4rem}
   .sztxt{font-size:1.25rem}
+}
+</style>
+<style id="review-css">
+/* ---------- 重要語句のタブの小タブ ---------- */
+.setwrap[data-set="w"]{gap:.5rem;--gl:#7B4FB8}
+.rtabs{flex:0 0 auto;display:flex;gap:.35rem}
+.rtabs button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.05rem;line-height:1.5;cursor:pointer;white-space:nowrap;flex:1 1 auto;
+  background:#fff;border:2px solid #CDB9EC;color:#6A40A8;border-radius:10px;padding:.24rem .5rem;transition:.15s}
+.rtabs button:hover{border-color:var(--gl)}
+.rtabs button.on{background:var(--gl);border-color:var(--gl);color:#fff}
+.setwrap[data-set="w"] button:focus-visible{outline:3px solid #FFD24A;outline-offset:2px}
+.setwrap[data-set="w"]:not([data-r="card"]) .wdocs{display:none}
+.rv{display:none;flex:1 1 auto;min-height:0;gap:.55rem}
+.rv.on{display:grid;animation:in .25s ease both}
+.rv em{font-style:normal;font-weight:700;color:var(--red)}
+.rv ruby rt{font-size:.45em;font-weight:500;letter-spacing:.02em}
+.rv .wl{display:block}.rv .wl + .wl{margin-top:.35em}
+.rbox{position:relative;min-width:0;min-height:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:.8rem 1rem;display:flex;flex-direction:column;gap:.6rem;overflow:hidden}
+.rbtn{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.15rem;line-height:1.5;cursor:pointer;background:#F4EFFB;border:2px solid #CDB9EC;color:#6A40A8;border-radius:99px;padding:.32rem 1.2rem;transition:.15s;white-space:nowrap}
+.rbtn:hover{border-color:var(--gl)}
+.rbtn.main{background:var(--gl);border-color:var(--gl);color:#fff}
+.rbtn.hint{background:#FFE58A;border-color:#E0BC45;color:var(--ink)}
+.rbtn[hidden]{display:none}
+.rfoot{flex:0 0 auto;margin-top:auto;display:flex;flex-wrap:wrap;gap:.5rem;justify-content:flex-end;align-items:center;min-height:2.6rem}
+.rfoot .l{margin-right:auto}
+.rttl{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:1.25rem;line-height:1.7}
+.rcnt{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;color:var(--gl);font-size:1.15rem;flex:0 0 auto}
+.rv .shake{animation:rvsh .36s}
+/* 語句クイズ */
+#rvQuiz{grid-template-columns:1.25fr 1fr}
+#rvQuiz.set{grid-template-columns:1fr}
+.rq-set{margin:auto;display:flex;flex-direction:column;gap:1.1rem;width:min(100%,46rem);max-height:100%;overflow:auto;padding:.2rem}
+.rq-set .g{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.rq-set .g button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.25rem;line-height:1.7;cursor:pointer;background:#fff;border:3px solid var(--line);border-radius:14px;padding:.55rem .6rem;color:var(--ink)}
+.rq-set .g button small{display:block;font-size:.75em;color:var(--ink-2);line-height:1.4}
+.rq-set .g button.on{border-color:var(--gl);background:#F4EFFB;color:#6A40A8}
+.rq-set .rbtn{align-self:center;font-size:1.35rem;padding:.45rem 2.6rem}
+.rq-txt{font-size:1.5rem;line-height:2.05;overflow:auto;min-height:0;flex:0 1 auto}
+.rq-txt.q{margin:auto 0}
+.rq-pic{flex:1 1 9rem;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.rq-in{position:relative}
+.rq-in img{display:block;width:100%;height:100%;border-radius:10px}
+.rq-mask{position:absolute;background:#FFF1C2;border:2px solid #E0BC45;border-radius:8px;display:grid;place-items:center;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:1.5rem;color:#A8770A}
+.rq-opts{display:flex;flex-direction:column;gap:.55rem;flex:1 1 auto;min-height:0;overflow:auto;justify-content:center;padding:.2rem}
+.rq-opts button{font:inherit;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.45rem;line-height:1.75;cursor:pointer;background:#fff;border:3px solid var(--line);border-radius:14px;padding:.4rem 1rem .3rem;color:var(--ink);text-align:center;flex:0 0 auto;transition:.15s}
+.rq-opts button:hover:enabled{border-color:var(--gl);background:#FBF8FF}
+.rq-opts button.ng{opacity:.32;text-decoration:line-through}
+.rq-opts button.cut{opacity:.32}
+.rq-opts button.ok{border-color:var(--red);background:#FFF3F1;color:var(--red);opacity:1}
+.rq-res{margin:auto;text-align:center;display:flex;flex-direction:column;gap:.9rem;align-items:center;max-height:100%;overflow:auto;width:100%;position:relative}
+.rq-res .big{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.6rem;line-height:1.8}
+.rq-res .big b{color:var(--red);font-size:1.6em}
+.rq-miss{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center}
+.rq-btns{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center}
+/* 年表ならべかえ */
+#rvNen{grid-template-rows:1fr 1fr}
+.rn-box{padding:.5rem .7rem;gap:.35rem}
+.rn-bar{flex:0 0 auto;display:flex;flex-wrap:wrap;align-items:center;gap:.45rem}
+.rn-bar .rttl{margin-right:auto;font-size:1.1rem}
+.rn-bar .rbtn{font-size:1.02rem;padding:.16rem .95rem}
+.rn-bar .rbtn.on{background:var(--gl);color:#fff;border-color:var(--gl)}
+.rn-g{flex:1 1 auto;min-height:0;display:grid;gap:.4rem;grid-template-columns:repeat(5,minmax(0,1fr));grid-auto-rows:minmax(0,1fr)}
+.rn-g.six{grid-template-columns:repeat(6,minmax(0,1fr))}
+.rn-c{font:inherit;cursor:pointer;min-width:0;min-height:0;border:2px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:.4rem;padding:.2rem .3rem;position:relative;overflow:hidden;text-align:left}
+.rn-g.six .rn-c{flex-direction:column;justify-content:center;text-align:center}
+.rn-c i:not(.no){flex:0 0 40%;aspect-ratio:3/2;border-radius:7px;background-repeat:no-repeat;max-height:100%}
+.rn-g.six .rn-c i:not(.no){flex:0 1 auto;width:min(100%,11.5rem)}
+.rn-c span{flex:0 1 auto;min-width:0;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:.95rem;line-height:1.65}
+.rn-g.six .rn-c span{font-size:1.02rem;flex:0 0 auto}
+.rn-c span b{display:block;color:var(--red);font-weight:900;line-height:1.3;font-size:1.1em}
+.rn-c.slot{border:2px dashed #C9A227;background:#FFF8DC;justify-content:center;cursor:pointer}
+.rn-c.slot em{font-style:normal;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:1.5rem;color:#C9A227}
+.rn-c.slot.cur{border-style:solid;box-shadow:0 0 0 3px rgba(201,162,39,.35)}
+.rn-c.slot small{font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:.95rem;line-height:1.6;color:#fff;border-radius:8px;padding:0 .5em;text-align:center}
+.rn-c.ok{border-color:#EFA79F;background:#FFF3F1;cursor:default}
+.rn-c.in{border-color:var(--gl)}
+.rn-c .no{position:absolute;left:.2rem;top:.15rem;background:var(--gl);color:#fff;border-radius:99px;min-width:1.5em;height:1.5em;font-style:normal;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:.8rem;display:grid;place-items:center;z-index:2}
+/* くらべる表（3つの時代） */
+#rvKurabe{grid-template-columns:1fr}
+.rk-t{flex:1 1 auto;min-height:0;overflow:auto;display:grid;grid-template-columns:7.4rem repeat(3,minmax(0,1fr));gap:.35rem;grid-template-rows:minmax(4.6rem,1fr) repeat(6,minmax(max-content,1fr))}
+.rk-h{border-radius:10px;color:#fff;font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:1.4rem;line-height:1.5;display:flex;align-items:center;justify-content:center;gap:.8rem;padding:.25rem;min-height:0;overflow:hidden}
+.rk-h i{height:100%;min-height:4rem;aspect-ratio:1.95;border-radius:8px;background-repeat:no-repeat}
+.rk-w{border-radius:10px;background:#F4EFFB;color:#6A40A8;font-family:"Zen Maru Gothic",sans-serif;font-weight:700;font-size:1.1rem;line-height:1.7;display:flex;align-items:center;justify-content:center;text-align:center;padding:.2rem .3rem}
+.rk-a{font:inherit;color:var(--ink);cursor:pointer;border:2px dashed #C9A227;background:#FFF8DC;border-radius:10px;padding:.15rem .8rem;font-size:1.15rem;line-height:1.8;text-align:left;display:flex;align-items:center;justify-content:center;min-height:3.6rem}
+.rk-a .q{font-family:"Zen Maru Gothic",sans-serif;font-weight:900;font-size:1.4rem;color:#A8770A}
+.rk-a.open{border-style:solid;border-color:#E0BC45;background:#fff;justify-content:flex-start}
+.rk-a .wl{display:inline}
+@keyframes rvsh{0%,100%{transform:none}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@media (max-width:940px){
+  #rvQuiz{grid-template-columns:1fr;grid-template-rows:1.15fr 1fr}
+  #rvQuiz.set{grid-template-rows:1fr}
+  .rk-h i{display:none}
+  .rq-opts{display:grid;grid-template-columns:1fr 1fr;align-content:center}
+}
+@media (max-width:600px){
+  .rtabs{overflow-x:auto;padding:2px}
+  .rtabs button{flex:0 0 auto}
+  .rbox{padding:.6rem .7rem;gap:.4rem}
+  .rq-set .g button{font-size:1.1rem}
+  .rq-txt{font-size:1.2rem;line-height:1.95}
+  .rq-opts button{font-size:1.15rem;padding:.25rem .3rem .15rem;line-height:1.7}
+  .rbtn{font-size:1rem;padding:.24rem .85rem}
+  .rn-g,.rn-g.six{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .rn-g.six{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .rn-g:not(.six) .rn-c span{font-size:.78rem;line-height:1.5}
+  .rn-g:not(.six) .rn-c i:not(.no){flex-basis:26%}
+  .rn-g.six .rn-c span{font-size:.76rem;line-height:1.5}
+  .rn-g.six .rn-c i:not(.no){width:52%}
+  .rn-bar .rttl{font-size:.95rem}
+  .rn-bar .rbtn{font-size:.88rem;padding:.1rem .6rem}
+  .rn-c.slot small{font-size:.76rem}
+  .rk-t{grid-template-columns:3.4rem repeat(3,minmax(0,1fr))}
+  .rk-w{font-size:.82rem}.rk-a{font-size:.88rem;padding:.15rem .25rem}.rk-a span{min-width:0}
+  .rk-h{font-size:1.05rem}.rk-h i{display:none}
+}
+</style>
+<!-- ============================================================
+     問題のらんの形（上の段：番号と○の数／下の段：大きな問題文）
+     ============================================================ -->
+<style id="qhead-css">
+.setwrap.task .qhead{flex-wrap:wrap;gap:.45rem .6rem;padding:.5rem .8rem .55rem}
+.setwrap.task .qhead p{order:1;flex:1 0 100%;font-size:1.6rem;line-height:1.35;
+  background:#E8F0FA;border-left:.48rem solid var(--accent);border-radius:.5rem;padding:.35rem 1rem}
+@media (max-width:600px){
+  .setwrap.task .qhead{gap:.3rem .5rem;padding:.4rem .6rem}
+  .setwrap.task .qhead p{font-size:1.35rem;padding:.25rem .6rem}
 }
 </style>
 </head>
@@ -1463,14 +1543,85 @@ const SHIRYO_QUIZ = [
   ],
 ];
 
-/* ---- 重要語句クイズ ----
-   ふつうは「説明を見て語句を答える」。pic の番号の語句は、絵に語句名が書かれていないので「絵を見て答える」。
-   alike … 答えがまぎらわしいので、同じ問題のえらぶことばに いっしょに出さない組 ---- */
-const WORD_QUIZ = {
-  per:10,
-  sets:[ ['1〜12', 1, 12], ['13〜24', 13, 24], ['25〜38', 25, 38], ['ぜんぶ', 1, 38] ],
-  pic:[5, 7, 9, 10, 14, 20, 22, 23, 31, 33],
-  alike:[ [1, 2, 3, 4, 13, 18], [2, 17], [24, 25, 26, 28, 30], [16, 17, 35], [19, 21], [31, 32], [34, 35], [3, 29] ],
+/* ====================================================================
+   「重要語句」のタブの小タブ（カード・語句クイズ・年表ならべかえ・3つの時代をくらべる）
+     番号は、どれも WORDS・WORD_IMG の番号。語句の番号がずれたら、ここも直す
+   ==================================================================== */
+const REVIEW_TITLE = {
+  quiz:'説明や絵に合う重要語句を、えらぼう。',
+  nen:'できごとを、古い順にならべよう。',
+  kurabe:'3つの時代には、どのようなちがいがあるのだろう。'
+};
+const QUIZ_RANGE = [
+  { n:'[全部:ぜんぶ]', a:1, b:38 },
+  { n:'[縄文時代:じょうもんじだい]のくらし', a:1, b:10 },
+  { n:'[弥生時代:やよいじだい]とくに', a:11, b:23 },
+  { n:'[古墳:こふん]と[大和朝廷:やまとちょうてい]', a:24, b:38 }
+];
+/* 説明の中に答えが出てしまう語句だけ、問題の文を書きかえる（正解のあとに出る説明は WORDS のもの） */
+const QUIZ_TXT = {
+  1:'[残:のこ]っているものなどを[手:て]がかりに、[昔:むかし]のようすを[考:かんが]えてえがいたもの。[実際:じっさい]のようすを[見:み]てかいたものではありません。',
+  2:'[人々:ひとびと]の[家:いえ]がたくさんあるところ。[縄文時代:じょうもんじだい]にも、[三内丸山遺跡:さんないまるやまいせき]のような[大:おお]きなものがありました。',
+  6:'ユネスコが[登録:とうろく]した、[未来:みらい]に[伝:つた]えていく[大切:たいせつ]な[文化財:ぶんかざい]や[自然:しぜん]。',
+  7:'[縄:なわ]を[転:ころ]がしてつけたもようのものが[多:おお]い、うつわ。[食:た]べ[物:もの]をにたきしたり、たくわえたりするのに[使:つか]いました。',
+  8:'[狩:か]りや[漁:りょう]、[採集:さいしゅう]をしてくらしていた[時代:じだい]。[今:いま]から[約:やく]1[万:まん]2000[年前:ねんまえ]から[約:やく]2300[年前:ねんまえ]まで[続:つづ]きました。',
+  10:'[木:き]の[実:み]や[土器:どき]のかけらなどが[出土:しゅつど]する、[昔:むかし]の[人:ひと]のごみすて[場:ば]のあと。[海:うみ]などでとって[食:た]べたもののからが、たくさん[積:つ]み[重:かさ]なっています。',
+  12:'[米作:こめづく]りが[広:ひろ]まったころに[使:つか]われた、うすくてかたく、もようの[少:すく]ないうつわ。[高:たか]い[温度:おんど]で[焼:や]かれ、[米:こめ]のにたきなどに[使:つか]われました。',
+  14:'[米:こめ]などを[保存:ほぞん]しておく[建物:たてもの]。しっ[気:け]やねずみから[米:こめ]を[守:まも]るために、[地面:じめん]からはなしてつくりました。',
+  17:'[人々:ひとびと]をまとめ、[指導:しどう]する[人:ひと]。[米作:こめづく]りや[祭:まつ]りの[中心:ちゅうしん]となりました。[争:あらそ]いに[勝:か]つと、[豪族:ごうぞく]になっていきました。',
+  21:'[昔:むかし]、[中国:ちゅうごく]の[人々:ひとびと]が[日本:にほん]をよんだ[名前:なまえ]。',
+  25:'[王:おう]や[豪族:ごうぞく]の[大:おお]きな[墓:はか]が、さかんにつくられた[時代:じだい]。3[世紀:せいき]なかごろから7[世紀:せいき][初:はじ]めごろまで[続:つづ]きました。',
+  26:'[大阪府:おおさかふ][堺市:さかいし]にある、[仁徳天皇陵:にんとくてんのうりょう]ともよばれる[墓:はか]。[全長:ぜんちょう]は486mあり、[同:おな]じ[形:かたち]の[墓:はか]の[中:なか]で、[日本:にほん]で[最:もっと]も[大:おお]きなものです。',
+  28:'[四角:しかく]い[形:かたち]と[丸:まる]い[形:かたち]を[合:あ]わせた[墓:はか]。[九州:きゅうしゅう]から[東北地方:とうほくちほう]まで[広:ひろ]がっています。',
+  30:'[奈良県:ならけん][明日香村:あすかむら]にある、[色:いろ]あざやかな[壁画:へきが]で[知:し]られる[墓:はか]。7[世紀:せいき]の[終:お]わりから8[世紀:せいき]の[初:はじ]めごろにつくられたと[考:かんが]えられています。',
+  34:'[奈良県:ならけん]と[大阪府:おおさかふ]のあたりで、[大王:おおきみ]を[中心:ちゅうしん]につくられた[政府:せいふ]。[各地:かくち]の[王:おう]を[役人:やくにん]にしました。',
+  35:'[各地:かくち]の[王:おう]や[豪族:ごうぞく]を[従:したが]えた、[大和朝廷:やまとちょうてい]の[中心:ちゅうしん]となった[人物:じんぶつ]。のちに[天皇:てんのう]と[呼:よ]ばれるようになりました。'
+};
+/* 「絵を見て」に出す語句。数字は、絵の中の答えの字を「？」でかくすところ（絵の左上からの％：[x,y,はば,高さ]） */
+const QUIZ_PIC = {
+  3:[[79,66,15.5,16]], 4:[[43.5,4,35.5,7.5]], 5:[], 6:[[20.5,6,23.5,9]], 7:[], 9:[], 10:[],
+  12:[[32,4,37,13]], 14:[], 15:[[55,6.5,18,10]], 20:[], 22:[], 23:[], 26:[[72,89,23.5,8]], 27:[],
+  28:[[24,4,52,12.5]], 29:[[55,4.5,23.5,8.5]], 30:[[4,3,69,8.5]], 31:[], 32:[], 33:[],
+  35:[[57,4.5,40,11]], 36:[[43.5,7,13,35.5],[72,85,11,12]], 37:[[37,70,19,12.5],[5.5,83,11.5,15.5],[85,85,8.5,6]], 38:[[28.5,6,42.5,13]]
+};
+/* まちがいの答えは、同じなかまから先に出す */
+const QUIZ_KIND = [
+  [2,3,4,6,13,18], [5,10,14,22], [7,9,12,23,29], [8,11,25], [16,17,20,27,35], [19,21,34], [24,26,28,30], [15,31,32,33], [1,36,37,38]
+];
+/* いっしょに出すと、答えが2つに見える組。all … いつも　pic … 「絵を見て」のときだけ */
+const QUIZ_BAN = {
+  all:[[2,3],[2,4],[2,13],[2,18],[3,4],[3,10],[3,13],[3,18],[3,29],[4,6],[24,26],[24,28],[24,30],[26,28],[16,17],[16,35],[17,35],[19,21],[31,32],[34,35]],
+  pic:[[3,5],[3,6],[3,14],[3,22],[4,5],[4,14],[4,22],[5,6],[6,14],[6,22],[7,29],[9,29],[12,29],[23,29],[12,15],[14,15],[12,27],[15,27],[27,31],[27,32],[26,30],[28,30],[26,32],[28,32],[30,32],[26,35],[28,35],[36,37],[36,38],[37,38]]
+};
+/* 年表ならべかえ。古い順に書く。easy:true が「6まい」に出るもの
+   crop … 絵の中の出すところ（左上からの％：[x,y,はば,高さ]）。年や題の字が入らないように切ってある */
+const NENPYO = [
+  { y:'約1万2000年前', era:0, easy:true, t:'[縄文時代:じょうもんじだい]がはじまる', img:WORD_IMG[8], crop:[0,30,100,66.7] },
+  { y:'約5900年前', era:0, t:'[三内丸山:さんないまるやま]に[人々:ひとびと]が[住:す]みはじめる', img:WORD_IMG[4], crop:[0,20,100,66.7] },
+  { y:'約2400年前', era:1, easy:true, t:'[米作:こめづく]りが[伝:つた]わる', img:WORD_IMG[15], crop:[0,30,100,66.7] },
+  { y:'3世紀', era:1, easy:true, t:'[卑弥呼:ひみこ]が[女王:じょおう]になる', img:WORD_IMG[20], crop:[17,2,66,44] },
+  { y:'3世紀中ごろ', era:2, easy:true, t:'[古墳:こふん]がつくられはじめる', img:WORD_IMG[25], crop:[0,14,100,66.7] },
+  { y:'5世紀中ごろ', era:2, easy:true, t:'[大仙古墳:だいせんこふん]ができる', img:WORD_IMG[26], crop:[0,18,100,66.7] },
+  { y:'6世紀', era:2, easy:true, t:'[仏教:ぶっきょう]が[伝:つた]わる', img:WORD_IMG[33], crop:[8,20,69,46] },
+  { y:'7世紀の終わり〜8世紀の初めごろ', era:3, t:'[高松塚古墳:たかまつづかこふん]がつくられる', img:WORD_IMG[30], crop:[4,26,96,64] },
+  { y:'712年', era:3, t:'[古事記:こじき]が[完成:かんせい]する', img:WORD_IMG[36], crop:[57.5,8,42,28] },
+  { y:'720年', era:3, t:'[日本書紀:にほんしょき]が[完成:かんせい]する', img:WORD_IMG[37], crop:[2,4,96,64] }
+];
+const NENPYO_ERA = [
+  { n:'[縄文時代:じょうもんじだい]', c:'#B5651D' }, { n:'[弥生時代:やよいじだい]', c:'#3F8F3A' }, { n:'[古墳時代:こふんじだい]', c:'#2F6FB0' }, { n:'[古墳時代:こふんじだい]のあと', c:'#7B4FB8' }
+];
+/* 3つの時代をくらべる（左から 縄文・弥生・古墳） */
+const KURABE = {
+  tab:'3つの[時代:じだい]をくらべる',
+  cols:[ { n:'[縄文時代:じょうもんじだい]', img:WORD_IMG[8], crop:[0,42,100,51.3], c:'#B5651D' }, { n:'[弥生時代:やよいじだい]', img:WORD_IMG[11], crop:[0,40,100,51.3], c:'#3F8F3A' }, { n:'[古墳時代:こふんじだい]', img:WORD_IMG[25], crop:[0,20,100,51.3], c:'#2F6FB0' } ],
+  rows:[
+    { w:'[続:つづ]いた[時期:じき]', a:['[約:やく]1[万:まん]2000[年前:ねんまえ]から、[約:やく]2300[年前:ねんまえ]まで。', '[約:やく]2400[年前:ねんまえ]から、3[世紀:せいき][中:なか]ごろまで。', '3[世紀:せいき][中:なか]ごろから、7[世紀:せいき][初:はじ]めごろまで。'] },
+    { w:'くらし', a:['{[狩:か]りや[漁:りょう]、[採集:さいしゅう]}で[食料:しょくりょう]を[手:て]に[入:い]れた。', '{[米作:こめづく]り}が[広:ひろ]がり、[米:こめ]が[主食:しゅしょく]になっていった。', '{[渡来人:とらいじん]}が、[新:あたら]しい[技術:ぎじゅつ]や[文化:ぶんか]を[伝:つた]えた。'] },
+    { w:'[土器:どき]', a:['{[縄文土器:じょうもんどき]}。[縄目:なわめ]のもようのものが[多:おお]い。', '{[弥生土器:やよいどき]}。うすくてかたく、もようが[少:すく]ない。', '[渡来人:とらいじん]が、{[新:あたら]しい[土器:どき]}のつくり[方:かた]を[伝:つた]えた。'] },
+    { w:'[道具:どうぐ]', a:['{[石:いし]や[骨:ほね]}の[道具:どうぐ]を、[狩:か]りや[漁:りょう]に[使:つか]った。', '{[石包丁:いしぼうちょう]や[田:た]げた}を、[米作:こめづく]りに[使:つか]った。', '{[鉄:てつ]の[武器:ぶき]や[農具:のうぐ]}が[広:ひろ]まった。'] },
+    { w:'[人々:ひとびと]の<br>まとまり', a:['[家:いえ]が[集:あつ]まって、{[集落:しゅうらく]}ができた。', 'むらどうしの{[争:あらそ]い}がおこり、やがて{くに}ができた。', '{[大和朝廷:やまとちょうてい]}が、[各地:かくち]の[王:おう]や[豪族:ごうぞく]を[従:したが]えた。'] },
+    { w:'[遺跡:いせき]や[古墳:こふん]', a:['{[三内丸山遺跡:さんないまるやまいせき]}（[青森県:あおもりけん]）など。', '{[登呂遺跡:とろいせき]}（[静岡県:しずおかけん]）、{[吉野ヶ里遺跡:よしのがりいせき]}（[佐賀県:さがけん]）など。', '{[大仙古墳:だいせんこふん]}（[大阪府:おおさかふ]）など。'] }
+  ]
 };
 
 /* ▲ 書きかえるのはここまで ▲ */
@@ -2274,8 +2425,8 @@ if(WORDS.length){ wShowPage(0); wSelect(0); }
 </script>
 
 <!-- ============================================================
-     「資料」のタブと、重要語句クイズのしくみ — ふつうはさわらない
-     （中身は SHIRYO・SHIRYO_QUIZ・WORD_QUIZ に書く）
+     「資料」のタブのしくみ — ふつうはさわらない
+     （中身は SHIRYO・SHIRYO_QUIZ に書く）
      ============================================================ -->
 <script>
 (function(){
@@ -2590,7 +2741,6 @@ if(WORDS.length){ wShowPage(0); wSelect(0); }
     if(b === sb && !made){ made = true; show(0); }
     else if(b !== sb){ close(); if(Q) endQuiz(); }
     if(b === sb) refit();
-    wqClose();
   });
   SET_TITLE.s = SHIRYO[0].title;
   function refit(){
@@ -2608,83 +2758,185 @@ if(WORDS.length){ wShowPage(0); wSelect(0); }
     else return;
     e.preventDefault(); e.stopImmediatePropagation();
   }, true);
+})();
+</script>
 
-  /* ========== 重要語句クイズ ========== */
-  const go = el('button', 'wqgo', 'クイズ'); go.type = 'button'; $('wboard').appendChild(go);
-  const wq = el('div', 'wquiz'); wordWrap.appendChild(wq);
-  let R = null;
-  function wqClose(){ R = null; wq.classList.remove('on'); wq.innerHTML = ''; }
-  function wqBtn(t, c, f){ const b = el('button', c, t); b.type = 'button'; b.addEventListener('click', f); return b; }
-  function wqHead(t, dots){
-    const h = el('div', 'wqhead', '<b>重要語句クイズ</b><span>' + t + '</span><span class="dots">' + (dots || '') + '</span>');
-    h.appendChild(wqBtn('やめる', 'wqs', wqClose)); return h;
+<!-- ============================================================
+     重要語句のタブの小タブのしくみ — ふつうはさわらない
+     （中身は QUIZ_…・NENPYO・KURABE に書く）
+     ============================================================ -->
+<script>
+window.ReviewTab = (function(){
+  'use strict';
+  const rb = s=>String(s).replace(/\[([^:\]]+):([^\]]+)\]/g, '<ruby>$1<rt>$2</rt></ruby>').replace(/\{/g, '<em>').replace(/\}/g, '</em>');
+  const wrap = wordWrap, docs = wrap.querySelector('.wdocs');
+  const btn = (cls, html, fn)=>{ const b = el('button', cls, html); b.type = 'button'; b.addEventListener('click', fn); return b; };
+  const shake = e=>{ e.classList.remove('shake'); void e.offsetWidth; e.classList.add('shake'); setTimeout(()=>e.classList.remove('shake'), 380); };
+  const stampOn = box=>{ let s = box.querySelector('.stamp'); if(!s) s = mkStamp(box); popStamp(s); };
+  /* 絵の一部だけを出す（crop は左上からの％） */
+  const cropCss = (src, c)=>'background-image:url(\'' + src + '\');background-size:' + (10000 / c[2]) + '% ' + (10000 / c[3]) + '%;background-position:' +
+    (c[2] >= 100 ? 0 : c[0] / (100 - c[2]) * 100) + '% ' + (c[3] >= 100 ? 0 : c[1] / (100 - c[3]) * 100) + '%';
+
+  /* ---- 小タブ ---- */
+  const TABS = [
+    { k:'card', n:'カード' }, { k:'quiz', n:'[語句:ごく]クイズ', id:'rvQuiz' },
+    { k:'nen', n:'[年表:ねんぴょう]ならべかえ', id:'rvNen' }, { k:'kurabe', n:KURABE.tab, id:'rvKurabe' }
+  ];
+  const bar = el('div', 'rtabs'); bar.id = 'rtabs';
+  wrap.insertBefore(bar, docs); wrap.dataset.r = 'card';
+  const made = {}, make = {};
+  TABS.forEach(t=>{
+    t.b = btn(t.k === 'card' ? 'on' : '', t.n.replace(/\[([^:\]]+):[^\]]+\]/g, '$1'), ()=>go(t.k)); bar.appendChild(t.b);
+    if(t.id){ t.p = el('div', 'rv'); t.p.id = t.id; wrap.appendChild(t.p); }
+  });
+  function go(k){
+    wrap.dataset.r = k;
+    TABS.forEach(t=>{ t.b.classList.toggle('on', t.k === k); if(t.p) t.p.classList.toggle('on', t.k === k); });
+    SET_TITLE.w = REVIEW_TITLE[k] || WORD_TAB.title;
+    if(curSet === 'w') h1set.textContent = SET_TITLE.w;
+    if(k !== 'card' && !made[k]){ made[k] = true; make[k](TABS.find(t=>t.k === k).p); }
+    if(k === 'quiz') fitPic();
   }
-  function wqMenu(){
-    R = null; wq.classList.add('on'); wq.innerHTML = ''; wq.appendChild(wqHead(''));
-    const m = el('div', 'wqmid', '<h2>どの語句から出しますか</h2>'), s = el('div', 'wqsets');
-    WORD_QUIZ.sets.forEach(v=>s.appendChild(wqBtn(v[0], '', ()=>wqStart(v))));
-    m.append(s, el('p', '', '説明や絵に合う語句をえらびます。1回に' + WORD_QUIZ.per + '問です。'));
-    wq.appendChild(m);
-  }
-  function wqStart(v){
-    const all = []; for(let n = v[1]; n <= Math.min(v[2], WORDS.length); n++) all.push(n);
-    R = { set:v, list:shuffle(all).slice(0, WORD_QUIZ.per), i:0, miss:[] };
-    wqAsk();
-  }
-  function wqAsk(){
-    const my = R, n = R.list[R.i], d = WORDS[n - 1], pic = WORD_QUIZ.pic.includes(n) && !!WORD_IMG[n];
-    let missed = false;
-    wq.innerHTML = '';
-    wq.appendChild(wqHead((R.i + 1) + ' ／ ' + R.list.length, R.list.map((_, k)=>k < R.i ? '●' : k === R.i ? '◎' : '○').join('')));
-    const body = el('div', 'wqbody'), a = el('div', 'wqa'), ch = el('div', 'wqch'), foot = el('div', 'wqfoot');
-    a.appendChild(el('p', 'wqask', pic ? 'この絵に合う語句は、どれですか。' : 'この説明に合う語句は、どれですか。'));
-    if(pic){ const p = el('div', 'wqpic'); p.style.backgroundImage = 'url("' + WORD_IMG[n] + '")'; a.appendChild(p); }
-    else{
-      /* 説明の中に答えの語句があるときは「？」にする */
-      const mark = d.wr || '[' + d.w + ':' + d.r + ']';
-      a.appendChild(el('div', 'wqtxt', wordTxtHTML(d.t.split(mark).join('＠')).split('＠').join('<span class="wqhole">？</span>')));
+
+  /* ================= 語句クイズ ================= */
+  const PER = 10;
+  let Q = null, qMode = 'txt', qRange = 0, fitPic = ()=>{};
+  make.quiz = P=>{
+    const list = r=>{ const a = []; for(let i = r.a; i <= r.b; i++) if(qMode === 'txt' || QUIZ_PIC[i]) a.push(i); return a; };
+    const banned = (a, b)=>QUIZ_BAN.all.concat(qMode === 'pic' ? QUIZ_BAN.pic : []).some(p=>(p[0] === a && p[1] === b) || (p[0] === b && p[1] === a));
+    function options(n){
+      const kind = QUIZ_KIND.find(g=>g.includes(n)) || [], out = [n];
+      const add = pool=>shuffle(pool).forEach(x=>{ if(out.length < 4 && (qMode === 'txt' || QUIZ_PIC[x]) && !out.includes(x) && !banned(n, x) && WORDS[x - 1].w !== WORDS[n - 1].w) out.push(x); });
+      add(kind); add(WORDS.map((_, i)=>i + 1));
+      return shuffle(out);
     }
-    const bad = new Set([n]); WORD_QUIZ.alike.forEach(g=>{ if(g.includes(n)) g.forEach(x=>bad.add(x)); });
-    const from = pic ? WORD_QUIZ.pic : WORDS.map((_, k)=>k + 1);
-    const opts = shuffle([n].concat(shuffle(from.filter(x=>!bad.has(x) && x <= WORDS.length)).slice(0, 3)));
-    opts.forEach(x=>{
-      const b = wqBtn(wRuby(WORDS[x - 1]), '', ()=>{
-        if(b.disabled || R !== my) return;
-        if(x !== n){ if(!missed){ missed = true; R.miss.push(n); } b.classList.add('shake', 'wrong'); b.disabled = true; setTimeout(()=>b.classList.remove('shake'), 360); return; }
-        playPinpon(); b.classList.add('right'); b.classList.remove('off');
-        ch.querySelectorAll('button').forEach(y=>{ y.disabled = true; if(y !== b) y.classList.add('wrong'); });
-        /* 答えのあとは、絵の問題なら説明を、説明の問題なら絵を見せる */
-        const old = a.querySelector('.wqpic,.wqtxt'); old.remove();
-        a.querySelector('.wqask').innerHTML = pic ? '説明' : 'イラスト';
-        if(pic) a.appendChild(el('div', 'wqtxt', wordTxtHTML(d.t)));
-        else if(WORD_IMG[n]){ const p = el('div', 'wqpic'); p.style.backgroundImage = 'url("' + WORD_IMG[n] + '")'; a.appendChild(p); }
-        a.appendChild(el('p', 'wqname', '○ ' + wRuby(d)));
-        foot.innerHTML = '';
-        const nx = wqBtn(R.i + 1 < R.list.length ? 'つぎの問題 ▶' : '結果を見る ▶', 'wqs main', ()=>{ if(R !== my) return; if(R.i + 1 < R.list.length){ R.i++; wqAsk(); } else wqEnd(); });
-        foot.appendChild(nx); nx.focus({ preventScroll:true });
+    function setup(){
+      Q = null; fitPic = ()=>{};
+      P.className = 'rv set' + (wrap.dataset.r === 'quiz' ? ' on' : ''); P.innerHTML = '';
+      const box = el('div', 'rbox'), s = el('div', 'rq-set'); box.appendChild(s); P.appendChild(box);
+      const draw = ()=>{
+        s.innerHTML = '';
+        s.appendChild(el('p', 'rttl', rb('どちらで[問題:もんだい]を[出:だ]す？')));
+        const g = el('div', 'g'); s.appendChild(g);
+        [['txt', '[説明:せつめい]を[読:よ]んで'], ['pic', '[絵:え]を[見:み]て']].forEach(m=>g.appendChild(btn(m[0] === qMode ? 'on' : '', rb(m[1]), ()=>{ qMode = m[0]; draw(); })));
+        s.appendChild(el('p', 'rttl', rb('どこから[出:だ]す？')));
+        const h = el('div', 'g'); s.appendChild(h);
+        QUIZ_RANGE.forEach((r, i)=>h.appendChild(btn(i === qRange ? 'on' : '', rb(r.n) + '<small>' + list(r).length + '語</small>', ()=>{ qRange = i; draw(); })));
+        s.appendChild(btn('rbtn main', rb('はじめる'), ()=>start(shuffle(list(QUIZ_RANGE[qRange])).slice(0, PER))));
+      };
+      draw();
+    }
+    function start(ns){ Q = { ns, i:0, miss:[] }; ask(); }
+    function picBox(n, masks){
+      const o = el('div', 'rq-pic'), inn = el('div', 'rq-in'), im = el('img'); im.alt = ''; inn.appendChild(im); o.appendChild(inn);
+      (masks || []).forEach(m=>{ const k = el('span', 'rq-mask', '？'); k.style.cssText = 'left:' + m[0] + '%;top:' + m[1] + '%;width:' + m[2] + '%;height:' + m[3] + '%'; inn.appendChild(k); });
+      fitPic = ()=>{ if(!im.naturalWidth || !o.clientHeight) return; const s = Math.min(o.clientWidth / im.naturalWidth, o.clientHeight / im.naturalHeight); inn.style.width = im.naturalWidth * s + 'px'; inn.style.height = im.naturalHeight * s + 'px'; };
+      im.onload = ()=>fitPic(); im.src = WORD_IMG[n];
+      new ResizeObserver(()=>fitPic()).observe(o);
+      return o;
+    }
+    function ask(){
+      const n = Q.ns[Q.i], d = WORDS[n - 1], opts = options(n);
+      let missed = false;
+      P.className = 'rv on'; P.innerHTML = ''; fitPic = ()=>{};
+      const L = el('div', 'rbox'), R = el('div', 'rbox'); P.append(L, R);
+      L.appendChild(el('p', 'rcnt', (Q.i + 1) + ' / ' + Q.ns.length + '問目'));
+      if(qMode === 'txt') L.appendChild(el('p', 'rq-txt q', wordTxtHTML(QUIZ_TXT[n] || d.t).replace(/<\/?em>/g, '')));
+      else L.appendChild(picBox(n, QUIZ_PIC[n]));
+      R.appendChild(el('p', 'rttl', rb('どの[語句:ごく]かな？')));
+      const O = el('div', 'rq-opts'); R.appendChild(O);
+      const foot = el('div', 'rfoot');
+      const hb = btn('rbtn hint l', 'ヒント', ()=>{ shuffle([...O.children].filter(b=>+b.dataset.n !== n && !b.disabled)).slice(0, 2).forEach(b=>{ b.classList.add('cut'); b.disabled = true; }); hb.hidden = true; });
+      const nx = btn('rbtn main', Q.i + 1 < Q.ns.length ? 'つぎへ' : rb('[結果:けっか]を[見:み]る'), ()=>{ Q.i++; Q.i < Q.ns.length ? ask() : result(); }); nx.hidden = true;
+      foot.append(hb, btn('rbtn', 'やめる', setup), nx); R.appendChild(foot);
+      opts.forEach(x=>{
+        const b = btn('', wRuby(WORDS[x - 1]), ()=>{
+          if(x !== n){ if(!missed){ missed = true; Q.miss.push(n); } b.classList.add('ng'); b.disabled = true; shake(b); return; }
+          playPinpon(); b.classList.add('ok'); [...O.children].forEach(y=>{ y.disabled = true; if(y !== b) y.classList.add('cut'); });
+          hb.hidden = true; nx.hidden = false;
+          [...L.children].slice(1).forEach(e=>e.remove());
+          L.append(el('p', 'rq-txt', wordTxtHTML(d.t)), picBox(n)); fitPic(); nx.focus({ preventScroll:true });
+        });
+        b.dataset.n = x; O.appendChild(b);
       });
-      b.dataset.n = x; ch.appendChild(b);
-    });
-    /* ヒント：まちがいを2つ、線で消す（もう一度おすと、もとにもどる） */
-    const off = shuffle(opts.filter(x=>x !== n)).slice(0, 2);
-    foot.appendChild(wqBtn('ヒント', 'wqs hintb', ()=>ch.querySelectorAll('button').forEach(b=>{ if(off.includes(+b.dataset.n)) b.classList.toggle('off'); })));
-    body.append(a, ch); wq.append(body, foot);
-  }
-  function wqEnd(){
-    const L = R.list.length, miss = R.miss, set = R.set;
-    wq.innerHTML = ''; wq.appendChild(wqHead('おわり！'));
-    const m = el('div', 'wqmid', '<h2>' + L + '問中、' + (L - miss.length) + '問を1回で答えました。</h2>');
-    if(miss.length){
-      m.appendChild(el('p', '', 'もう一度見ておこう（おすと、説明が出ます）'));
-      const s = el('div', 'wqmiss');
-      miss.forEach(n=>s.appendChild(wqBtn(wRuby(WORDS[n - 1]), '', ()=>{ wqClose(); wShowPage(Math.floor((n - 1) / W_PER)); wSelect(n - 1); wOpenBig(n - 1); })));
-      m.appendChild(s);
     }
-    const f = el('div', 'wqsets'); f.append(wqBtn('もう一度', '', ()=>wqStart(set)), wqBtn('ほかの語句', '', wqMenu)); m.appendChild(f);
-    wq.appendChild(m);
-    if(!miss.length) popStamp(mkStamp(m));
-  }
-  go.addEventListener('click', wqMenu);
+    function result(){
+      const all = Q.ns.length, miss = Q.miss.slice(), ns = Q.ns; fitPic = ()=>{};
+      P.className = 'rv set on'; P.innerHTML = '';
+      const box = el('div', 'rbox'), r = el('div', 'rq-res'); box.appendChild(r); P.appendChild(box);
+      r.appendChild(el('p', 'big', rb(all + '[問中:もんちゅう]、') + '<b>' + (all - miss.length) + '</b>' + rb('[問:もん]を、1[回:かい]で[正:ただ]しくえらべました。')));
+      if(miss.length){
+        r.appendChild(el('p', 'rttl', rb('もう[一度:いちど]たしかめたい[語句:ごく]（おすと、カードが[出:で]ます）')));
+        const m = el('div', 'rq-miss'); r.appendChild(m);
+        miss.forEach(n=>m.appendChild(btn('rbtn', wRuby(WORDS[n - 1]), ()=>{ go('card'); wShowPage(Math.floor((n - 1) / W_PER)); wSelect(n - 1); wOpenBig(n - 1); })));
+      }
+      const bs = el('div', 'rq-btns'); r.appendChild(bs);
+      if(miss.length) bs.appendChild(btn('rbtn main', rb('まちがえた[語句:ごく]だけ、もう[一度:いちど]'), ()=>start(shuffle(miss))));
+      bs.appendChild(btn('rbtn' + (miss.length ? '' : ' main'), rb('[同:おな]じはんいで、もう[一度:いちど]'), ()=>start(shuffle(list(QUIZ_RANGE[qRange])).slice(0, PER))));
+      bs.appendChild(btn('rbtn', rb('はんいをえらびなおす'), setup));
+      if(!miss.length) stampOn(box);
+    }
+    setup();
+  };
+
+  /* ================= 年表ならべかえ ================= */
+  make.nen = P=>{
+    let easy = true, items, slots, locked, cur, tray, hint;
+    const T = el('div', 'rbox rn-box'), B = el('div', 'rbox rn-box'); P.append(T, B);
+    const tb = el('div', 'rn-bar'), tg = el('div', 'rn-g'), bb = el('div', 'rn-bar'), bg = el('div', 'rn-g'); T.append(tb, tg); B.append(bb, bg);
+    const msg = el('p', 'rttl'); const b6 = btn('rbtn', '6まい', ()=>{ easy = true; init(); }), b10 = btn('rbtn', '10まい', ()=>{ easy = false; init(); });
+    tb.append(msg, b6, b10);
+    const m2 = el('p', 'rttl'), hb = btn('rbtn hint', 'ヒント', ()=>{ hint = !hint; draw(); }), ck = btn('rbtn main', rb('[答:こた]え[合:あ]わせ'), check), rs = btn('rbtn', 'はじめから', init);
+    bb.append(m2, hb, rs, ck);
+    const card = (k, cls, fn, no)=>{ const d = items[k], b = btn('rn-c ' + cls, '<i style="' + cropCss(d.img, d.crop) + '"></i><span>' + (locked[no] ? '<b>' + d.y + '</b>' : '') + rb(d.t) + '</span>', fn); return b; };
+    const full = ()=>slots.every(x=>x != null), empty = ()=>slots.findIndex(x=>x == null);
+    function draw(){
+      tg.innerHTML = ''; bg.innerHTML = '';
+      const done = locked.every(x=>x);
+      if(cur < 0 || slots[cur] != null) cur = empty();
+      slots.forEach((k, s)=>{
+        let b;
+        if(k == null){
+          const e = NENPYO_ERA[items[s].era];
+          b = btn('rn-c slot' + (s === cur ? ' cur' : ''), hint ? '<small style="background:' + e.c + '">' + rb(e.n) + '</small>' : '<em>？</em>', ()=>{ cur = s; draw(); });
+        }else b = card(k, locked[s] ? 'ok' : 'in', ()=>{ if(locked[s]) return; tray.push(k); slots[s] = null; cur = s; draw(); }, s);
+        b.appendChild(el('i', 'no', String(s + 1))); tg.appendChild(b);
+      });
+      tray.forEach(k=>bg.appendChild(card(k, '', ()=>{ if(cur < 0) return; slots[cur] = k; tray = tray.filter(x=>x !== k); cur = -1; draw(); })));
+      msg.innerHTML = done ? rb('できた！[古:ふる]い[順:じゅん]にならびました。') : rb('1が、いちばん[古:ふる]いできごとです。');
+      m2.innerHTML = done ? '' : full() ? rb('「[答:こた]え[合:あ]わせ」をおそう。') : rb('カードをおすと、[上:うえ]のわくに[入:はい]ります。');
+      ck.hidden = done || !full(); hb.hidden = done || full();
+      B.style.visibility = ''; b6.classList.toggle('on', easy); b10.classList.toggle('on', !easy);
+    }
+    function check(){
+      let bad = 0;
+      slots.forEach((k, s)=>{ if(k === s) locked[s] = true; else{ bad++; tray.push(k); slots[s] = null; } });
+      cur = -1; draw();
+      if(bad) shake(bg); else{ playPinpon(); stampOn(B); }
+    }
+    function init(){
+      items = NENPYO.filter(d=>!easy || d.easy); slots = items.map(()=>null); locked = items.map(()=>false); cur = 0; hint = false;
+      do{ tray = shuffle(items.map((_, k)=>k)); }while(tray.every((k, s)=>k === s));
+      [tg, bg].forEach(g=>g.classList.toggle('six', easy));
+      B.querySelectorAll('.stamp').forEach(s=>s.classList.remove('pop'));
+      draw();
+    }
+    init();
+  };
+
+  /* ================= 3つの時代をくらべる ================= */
+  make.kurabe = P=>{
+    const box = el('div', 'rbox'), t = el('div', 'rk-t'), foot = el('div', 'rfoot'), as = []; box.style.padding = '.6rem .7rem'; P.appendChild(box); box.append(t, foot);
+    t.appendChild(el('div'));
+    KURABE.cols.forEach(c=>{ const h = el('div', 'rk-h', '<i style="' + cropCss(c.img, c.crop) + '"></i><span>' + rb(c.n) + '</span>'); h.style.background = c.c; t.appendChild(h); });
+    const set = (x, on)=>{ x.b.classList.toggle('open', on); x.b.innerHTML = on ? '<span>' + wordTxtHTML(x.t) + '</span>' : '<span class="q">？</span>'; if(on) x.b.removeAttribute('aria-label'); else x.b.setAttribute('aria-label', '答えを見る'); };
+    KURABE.rows.forEach(r=>{
+      t.appendChild(el('div', 'rk-w', '<span>' + rb(r.w) + '</span>'));
+      r.a.forEach(txt=>{ const x = { t:txt }; x.b = btn('rk-a', '', ()=>set(x, !x.b.classList.contains('open'))); set(x, false); as.push(x); t.appendChild(x.b); });
+    });
+    foot.append(btn('rbtn', rb('[全部:ぜんぶ][見:み]る'), ()=>as.forEach(x=>set(x, true))), btn('rbtn', rb('[全部:ぜんぶ]かくす'), ()=>as.forEach(x=>set(x, false))));
+  };
+  return { go, make };
 })();
 </script>
 
